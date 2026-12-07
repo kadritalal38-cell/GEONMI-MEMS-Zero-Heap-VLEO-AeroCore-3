@@ -134,6 +134,10 @@ Verified & Owned by: Mohamed Talal Kadri (c) 2026
 > **Engineering Conclusion:** Achieving a **180-byte compiled core object footprint** with **zero dynamic memory allocation (`Zero-Heap`)** confirms that `AeroCore-3` is ready for direct Physical Hardware-in-the-Loop (HIL) deployment on radiation-tolerant flight microcontrollers (e.g., STM32H7 / ARM Cortex-M7/R5).
 
 
+<img width="683" height="892" alt="IMG-20261207-WA0021" src="https://github.com/user-attachments/assets/ed34c966-dccc-4392-8b29-7ca580cdc635" />
+
+
+
 ## Executive Summary & Core Value Proposition
 
 The **GEONMI Integrated Spacecraft Core** provides a next-generation flight control and power assistance solution optimized for Very Low Earth Orbit (**VLEO**, ~250 km altitude). 
