@@ -137,6 +137,8 @@ Verified & Owned by: Mohamed Talal Kadri (c) 2026
 <img width="683" height="892" alt="IMG-20261207-WA0021" src="https://github.com/user-attachments/assets/ed34c966-dccc-4392-8b29-7ca580cdc635" />
 
 
+<img width="720" height="723" alt="IMG-20261207-WA0020" src="https://github.com/user-attachments/assets/bbb5ec9c-ccb1-4f26-8339-fc3a408df8dd" />
+
 
 ## Executive Summary & Core Value Proposition
 
