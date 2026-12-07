@@ -17,7 +17,10 @@
 <img width="642" height="544" alt="Screenshot_٢٠٢٦١١٢٩-٢١٠٣٣٠_Gallery" src="https://github.com/user-attachments/assets/21266679-74dc-4688-b752-d1c9b951539d" />
 
 
-###Update (V3.2 Production Audit): While the source code remains strictly confidential, direct, unedited execution audits of the actual closed-source production core (V3.2)—covering 20,000,000 multi-mass orbital steps and 7/7 critical fault-injection tests—are publicly documented in the verification sections below.
+
+
+### Update (V3.2 Production Audit): While the source code remains strictly confidential, direct, unedited execution audits of the actual closed-source production core (V3.2)—covering 20,000,000 multi-mass orbital steps and 7/7 critical fault-injection tests—are publicly documented in the verification sections below.
+
 
 
 
