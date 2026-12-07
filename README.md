@@ -46,7 +46,7 @@ OVERALL: ALL PASS
 </pre>
 
 
-<img width="621" height="196" alt="Screenshot_٢٠٢٦١١٢٩-٢٠١٥٣٨_Gallery" src="https://github.com/user-attachments/assets/c84718d4-4eaa-4ac3-9a9a-1162749d80db" />
+<img width="556" height="181" alt="Screenshot_٢٠٢٦١٢٠٨-٠١٠٢٢٤_Chrome" src="https://github.com/user-attachments/assets/d6314c50-70a6-49f0-9790-b53b8db50444" />
 
 
 
