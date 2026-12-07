@@ -134,44 +134,86 @@ Verified & Owned by: Mohamed Talal Kadri (c) 2026
 > **Engineering Conclusion:** Achieving a **180-byte compiled core object footprint** with **zero dynamic memory allocation (`Zero-Heap`)** confirms that `AeroCore-3` is ready for direct Physical Hardware-in-the-Loop (HIL) deployment on radiation-tolerant flight microcontrollers (e.g., STM32H7 / ARM Cortex-M7/R5).
 
 
+================================================================================
+GEONMI INTEGRATED SPACECRAFT FLIGHT SYSTEM V3.2 - LEO STRESS TEST REPORT
+Author & IP Owner : Mohamed Talal Kadri
+Copyright         : (c) 2026 Mohamed Talal Kadri. All Rights Reserved.
+Verification Mode : 5,000,000 Steps/Mass | 100 Hz Real-Time SIL | Unbiased
+================================================================================
 
-Building upon the functional twin benchmarks above, the following reports represent direct, unedited execution audits of the actual closed-source production core (GEONMI_Integrated_Spacecraft_Core.hpp - V3.2) compiled with maximum optimization (g++ -O3 -std=c++17 -Wall -Wextra) and zero warnings:
+[TEST CASE: SPACECRAFT MASS = 15.0 kg]
+System Owner      : Mohamed Talal Kadri
+Audit Status      : PASSED (0 Safety/Numerical Violations)
+Thrust Envelope   : [0.0000, 50.0000] mN
+Final Altitude    : 249.9270 km
+Harvested Energy  : 0.00 J
+Propellant Cycles : 0 SIL tank resets
+Execution Time    : 0.559 s (0.112 us/cycle)
+
+[TEST CASE: SPACECRAFT MASS = 50.0 kg]
+System Owner      : Mohamed Talal Kadri
+Audit Status      : PASSED (0 Safety/Numerical Violations)
+Thrust Envelope   : [0.0000, 50.0000] mN
+Final Altitude    : 252.7725 km
+Harvested Energy  : 0.00 J
+Propellant Cycles : 0 SIL tank resets
+Execution Time    : 0.566 s (0.113 us/cycle)
+
+[TEST CASE: SPACECRAFT MASS = 120.0 kg]
+System Owner      : Mohamed Talal Kadri
+Audit Status      : PASSED (0 Safety/Numerical Violations)
+Thrust Envelope   : [0.0000, 50.0000] mN
+Final Altitude    : 254.2541 km
+Harvested Energy  : 0.00 J
+Propellant Cycles : 0 SIL tank resets
+Execution Time    : 0.547 s (0.109 us/cycle)
+
+[TEST CASE: SPACECRAFT MASS = 250.0 kg]
+System Owner      : Mohamed Talal Kadri
+Audit Status      : PASSED (0 Safety/Numerical Violations)
+Thrust Envelope   : [0.0000, 50.0000] mN
+Final Altitude    : 255.9447 km
+Harvested Energy  : 0.00 J
+Propellant Cycles : 0 SIL tank resets
+Execution Time    : 0.572 s (0.114 us/cycle)
+
+================================================================================
+GEONMI FLIGHT SYSTEM V3.2 - FAULT AUDIT REPORT
+Owner     : Mohamed Talal Kadri
 Copyright : (c) 2026 Mohamed Talal Kadri
 ==================================================================
 
 [PASS] T1: Low Orbit Breach (50km)
--> Thrust=0mN | SafeMode=1 | Code=1
+       -> Thrust=0mN | SafeMode=1 | Code=1
 [PASS] T2: Negative Resistance (-500R)
--> Thrust=0mN | SafeMode=1 | Code=4
+       -> Thrust=0mN | SafeMode=1 | Code=4
 [PASS] T3: NaN PID Gain Injection
--> Thrust=0mN | SafeMode=1 | Code=3
+       -> Thrust=0mN | SafeMode=1 | Code=3
 [PASS] T4: CPU Deadline Overrun (15ms)
--> FaultCode=10 | RealTime=Logged
+       -> FaultCode=10 | RealTime=Logged
 [PASS] T5: SafeMode Latch Lockout
--> PostFaultThrust=0mN | Locked=1
+       -> PostFaultThrust=0mN | Locked=1
 [PASS] T6: Aero-Ionic Energy Harvest
--> Power=6.16mW | Gate=Charging
+       -> Power=6.16mW | Gate=Charging
 [PASS] T7: Solar Storm Thrust Clamp
--> Clamped=50.0mN | SafeMode=0
+       -> Clamped=50.0mN | SafeMode=0
 
 ==================================================================
 FINAL SCORE : 7 / 7 Safety Tests Passed
-IP Owner : Mohamed Talal Kadri
-Copyright : (c) 2026 Mohamed Talal Kadri
+IP Owner    : Mohamed Talal Kadri
+Copyright   : (c) 2026 Mohamed Talal Kadri
 ==================================================================
 
-Critical Fault Isolation (T1–T3, T5): Immediate thruster cutoff (0 mN) and permanent SafeMode latch (Locked=1) upon orbital breach (50 km), hardware impedance anomalies (-500R), or NaN control corruption.
-
-Verified Aero-Ionic Harvesting (T6): Confirmed active charge-gate engagement delivering 6.16 mW under simulated ionospheric plasma conditions.
-
-Solar Storm Resilience (T7): Successfully clamped peak actuator demand at 50.0 mN during simulated geomagnetic storm drag spikes without triggering false shutdowns (SafeMode=0).
 
 
 
 <img width="683" height="892" alt="IMG-20261207-WA0021" src="https://github.com/user-attachments/assets/ed34c966-dccc-4392-8b29-7ca580cdc635" />
 
 
+
 <img width="720" height="723" alt="IMG-20261207-WA0020" src="https://github.com/user-attachments/assets/bbb5ec9c-ccb1-4f26-8339-fc3a408df8dd" />
+
+
 
 
 ## Executive Summary & Core Value Proposition
