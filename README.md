@@ -59,16 +59,14 @@ This verification milestone elevates standard Software-in-the-Loop (SIL) testing
 * **`DEP-10` — Full Propellant Depletion (`0.0 kg`) End-of-Life SafeMode:** **PASS**
 * **`SAF-11` — GPS/MEMS Blackout Fail-Safe Shutdown:** **PASS**
 
-![Aerospace SIL/HIL Audit 11/11 PASS](docs/images/aerospace_audit_11_11.png)
-
----
-
-### Previous Verification Milestones (Historical Baseline)
+![Aerospace SIL/HIL Audit 11/11 PASS]
 
 ---
 <img width="720" height="1246" alt="Screenshot_٢٠٢٦١٢٢٤-١٩٣٦١٦_Chrome" src="https://github.com/user-attachments/assets/d3026fc7-bb88-47ef-8014-7ea3ccd1d285" />
 
 ---
+Previous Verification Milestones (Historical Baseline)
+
 ### Update (V3.2 Production Audit): While the source code remains strictly confidential, direct, unedited execution audits of the actual closed-source production core (V3.2)—covering 20,000,000 multi-mass orbital steps and 7/7 critical fault-injection tests—are publicly documented in the verification sections below.
 
 
