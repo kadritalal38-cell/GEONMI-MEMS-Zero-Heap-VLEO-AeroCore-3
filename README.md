@@ -59,7 +59,7 @@ This verification milestone elevates standard Software-in-the-Loop (SIL) testing
 * **`DEP-10` — Full Propellant Depletion (`0.0 kg`) End-of-Life SafeMode:** **PASS**
 * **`SAF-11` — GPS/MEMS Blackout Fail-Safe Shutdown:** **PASS**
 
-![Aerospace SIL/HIL Audit 11/11 PASS]
+Aerospace SIL/HIL Audit 11/11 PASS
 
 ---
 <img width="720" height="1246" alt="Screenshot_٢٠٢٦١٢٢٤-١٩٣٦١٦_Chrome" src="https://github.com/user-attachments/assets/d3026fc7-bb88-47ef-8014-7ea3ccd1d285" />
