@@ -1,5 +1,6 @@
 # GEONMI™ Integrated Spacecraft Architecture
 
+[![DOI](https://zenodo.org)](https://doi.org/10.5281/zenodo.25499517)
 
 <div align="center">
 
